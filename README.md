@@ -21,4 +21,8 @@ ThreatForge’s pipeline includes:
 1. **Candidate Identification** – Extracts event‑triggered monitoring functions from framework source code and metadata.  
 2. **Payload Construction** – Builds controlled test payloads according to function parameter priorities.  
 3. **Dynamic Injection + Instrumentation** – Executes hooks in sandbox mode to capture runtime behaviors.  
-4. **Verification & Detection** – Determines over‑privileged functions by analyzing access to sensitive domains (`API keys`, `model outputs`, `device access`, `session metadata`). 
+4. **Verification & Detection** – Determines over‑privileged functions by analyzing access to sensitive domains (`API keys`, `model outputs`, `device access`, `session metadata`).
+
+
+[exampel.pdf](https://github.com/user-attachments/files/28339741/exampel.pdf)
+
