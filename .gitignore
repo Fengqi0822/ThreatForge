@@ -206,3 +206,8 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 .env
+
+# local environments and IDE/OS metadata
+.venv*/
+.idea/
+.DS_Store
