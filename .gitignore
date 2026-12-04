@@ -211,3 +211,6 @@ __marimo__/
 .venv*/
 .idea/
 .DS_Store
+
+# keep the raw run logs that hookguard/results/SUMMARY.md cites
+!hookguard/results/**/*.log
